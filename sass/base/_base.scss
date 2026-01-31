@@ -1,0 +1,8 @@
+@forward 'reset';
+@forward 'typography';
+
+@use '../abstracts/variables' as v;
+
+* {
+    background-color: v.$background;
+}

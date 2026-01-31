@@ -1,0 +1,68 @@
+  
+@use '../abstracts/variables' as v;
+@use '../abstracts/mixins' as m;
+
+.main__grid {
+    margin: 101px 0px 0px 160px;
+    display: grid;
+    width: 1760px;
+    height: 747px;
+    grid-template-columns: 1fr 1fr; // 200px 1fr 2fr auto 30%
+    grid-template-rows: 1fr 1fr;
+    gap: 144px 27px;
+
+    .grid__left-top {
+        width: 784px;
+
+        h1 {
+            margin-top: 42px;
+            font-weight: 700; // 200, 300, normal(400), 500, 600, bold(700), 800, 900
+            font-family: v.$secundary-font;
+            font-size: 80px;
+            line-height: 104px;
+            color: v.$white;
+        }
+
+        p {
+            margin-top: 24px;
+            width: 648px;
+            font-weight: 400; // 200, 300, normal(400), 500, 600, bold(700), 800, 900
+            font-size: 24px;
+            line-height: 40px;
+            color: v.$white;
+        }
+    }
+
+    .grid__right {
+        grid-column: 2 / 3;
+        grid-row: 1 / 3;
+    }
+}
+
+.grid__right {
+    width: 949px;
+    height: 906px;
+}
+
+.grid__left-bottom {
+    width: 616px;
+    height: 64px;
+    padding: 5px 0px 5px 0px;
+    display: flex;
+    align-items: center; // stretch(por defecto) | flex-start | flex-end | center | baseline
+    gap: 50px;
+
+    .build {
+        @include m.svg-icon('../img/build-icon.svg');
+    }
+
+    .share {
+        @include m.svg-icon('../img/share-icon.svg');
+    }
+
+    .get {
+        @include m.svg-icon('../img/get-icon2.svg');
+    }
+
+    
+}

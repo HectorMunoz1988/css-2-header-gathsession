@@ -1,0 +1,66 @@
+@use '../abstracts/variables' as v;
+
+.btn-primary {
+  color: v.$grey;
+  text-decoration: none; // elimina el subrayado
+  font-weight: 400; // 200, 300, normal(400), 500, 600, bold(700), 800, 900
+  font-family: v.$primary-font;
+  font-size: 18px;
+  line-height: 100%;
+  position: relative;
+
+  &:hover::before {
+    content: ""; // → | ✓ | ✔ | ★ | • | › | » | ✕  | ✦ | ⚠️ | 🔥 | ⭐ | 📌 | ❗ | 🔒 | 🔓 | 🔔 | 🛠️ | 📝 | 📎 | 📊 | Texto
+    display: block; // block | inline | inline-block | flex | grid | none | inline-flex | inline-grid | table | etc
+    width: 60%; // 200px | 10em | 5rem | 75%
+    height: 4px;
+    background-color: v.$pink;
+    position: absolute;
+    top: 28px;
+    left: 0px;
+  }
+
+  &:hover {
+    color: v.$white;
+  }
+}
+
+.btn-secundary {
+  margin-top: 32px;
+  display: inline-block;
+  background: v.$pink;
+  color: v.$white;
+  padding: 16px 69px;
+  text-decoration: none; // elimina el subrayado
+  font-weight: 400; // 200, 300, normal(400), 500, 600, bold(700), 800, 900
+  font-size: 18px;
+  line-height: 100%;
+  border-radius: 16px 16px 16px 0px;
+  
+  &:hover {
+    background: v.$orange;
+    color: v.$black;
+  }
+}
+
+.btn-tertiary {
+  position: relative;
+  margin-left: 32px;
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 100%;
+  color: v.$white;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+
+  .icon-arrow {
+    width: 40px;
+    height: 40px;
+    transition: transform 0.3s;
+  }
+
+  &:hover {
+    color: v.$orange;
+  }
+}

@@ -1,0 +1,21 @@
+  
+@use '../abstracts/variables' as v;
+
+.header__container {
+  margin: 37px 264px 0px 160px;
+  max-width: 1496px;
+  display: flex;
+  justify-content: space-between; // flex-start(por defecto) | flex-end | center | space-between | space-around | space-evenly
+  align-items: center; // stretch(por defecto) | flex-start | flex-end | center | baseline
+
+  .nav__list {
+    display: flex;
+    flex-direction: row; // row(por defecto) | row-reverse | column | column-reverse
+    justify-content: space-between; // flex-start(por defecto) | flex-end | center | space-between | space-around | space-evenly
+    gap: 48px;
+
+    li {
+      list-style: none;
+    }
+  }
+}
